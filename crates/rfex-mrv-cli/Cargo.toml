@@ -1,0 +1,10 @@
+[package]
+name = "rfex-mrv-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for RFeX Solar Digital MRV & Verifiable REC batch proofs."
+
+[dependencies]
+rfex-mrv-core = { path = "../rfex-mrv-core" }
+serde_json.workspace = true

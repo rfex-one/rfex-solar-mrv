@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rfex-mrv-core",
+    "crates/rfex-mrv-cli",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["RFeX Clean-Energy Contributors"]
+repository = "https://github.com/rfex-one/rfex-solar-mrv"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

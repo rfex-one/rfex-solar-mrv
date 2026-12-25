@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://solar.rfex.app/schemas/rfex.dmrv.interval.v1.json",
+  "title": "RFeX Clean-Energy Digital MRV 15-Minute Meter Interval (Solar PV, Wind, Hydro, Biomass & BESS)",
+  "type": "object",
+  "required": ["asset_id", "energy_source", "country_iso2", "meter_class", "interval_start_utc", "energy_kwh", "device_pubkey_hex", "tamper_flag"],
+  "properties": {
+    "asset_id": { "type": "string" },
+    "energy_source": { "enum": ["solar_pv", "wind", "small_hydro", "biomass", "bess_dispatch", "hybrid_clean"] },
+    "country_iso2": { "type": "string", "minLength": 2, "maxLength": 2 },
+    "meter_class": { "enum": ["0.2S", "0.5S"] },
+    "interval_start_utc": { "type": "string", "format": "date-time" },
+    "energy_kwh": { "type": "number", "minimum": 0 },
+    "poa_irradiance_wm2": { "type": "number", "minimum": 0 },
+    "device_pubkey_hex": { "type": "string", "pattern": "^[0-9a-fA-F]{64}$" },
+    "tamper_flag": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,10 @@
+[package]
+name = "rfex-mrv-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Zero-dependency native Rust FIPS 180-4 SHA-256 Merkle dMRV audit engine and verifiable REC batch issuer."
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

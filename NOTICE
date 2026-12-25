@@ -1,0 +1,5 @@
+RFeX Solar Digital MRV & Verifiable REC Protocol (rfex-solar-mrv)
+Copyright 2026 RFeX (https://rfex.one)
+
+Open-source Apache-2.0 Digital MRV protocol. Strictly isolated from Telecom/RF
+codebases. Contains zero speculative PoW tokenomics.
